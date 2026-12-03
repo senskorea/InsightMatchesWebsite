@@ -21,6 +21,15 @@
     main { width: min(100%, 440px); }
     img { display: block; width: 155px; height: auto; }
     h1 { margin: 24px 0 20px; font-size: 36px; letter-spacing: -.04em; }
+    [hidden] { display: none !important; }
+    form { display: grid; gap: 12px; }
+    label { font-weight: 600; }
+    input, button { font: inherit; border-radius: 8px; padding: 12px 14px; }
+    input { width: 100%; border: 1px solid #8da3b5; letter-spacing: .3em; }
+    button { border: 0; background: #0873a5; color: #fff; font-weight: 600; cursor: pointer; }
+    button:hover { background: #075d86; }
+    input:focus-visible, button:focus-visible { outline: 2px solid #0873a5; outline-offset: 3px; }
+    #error { margin: 0; color: #a32121; }
     nav { display: grid; gap: 10px; }
     a {
       display: flex;
@@ -42,11 +51,46 @@
   <main>
     <img src="/deck-assets/insightmatches-original.png" alt="InsightMatches">
     <h1>Presentations</h1>
-    <nav aria-label="Presentation decks">
+    <form id="access-form" autocomplete="off">
+      <label for="access-code">Enter the four digit access code</label>
+      <input id="access-code" type="text" inputmode="numeric" pattern="[0-9]{4}" maxlength="4" required aria-describedby="error">
+      <button type="submit">Continue</button>
+      <p id="error" role="alert" hidden>Incorrect code. Try again.</p>
+    </form>
+    <nav id="decks" aria-label="Presentation decks" hidden>
       <a href="/deck/">Main InsightMatches deck <span aria-hidden="true">→</span></a>
       <a href="/printed-deck/">Printed deck <span aria-hidden="true">→</span></a>
       <a href="/cit/">Global CIT deck <span aria-hidden="true">→</span></a>
     </nav>
+    <noscript>JavaScript is required to open the presentations list.</noscript>
   </main>
+  <script>
+    const form = document.getElementById('access-form');
+    const input = document.getElementById('access-code');
+    const decks = document.getElementById('decks');
+    const error = document.getElementById('error');
+    const storageKey = 'insightmatches-present-access';
+
+    function showDecks() {
+      form.hidden = true;
+      decks.hidden = false;
+    }
+
+    try {
+      if (sessionStorage.getItem(storageKey) === 'granted') showDecks();
+    } catch { /* Continue without session persistence if storage is unavailable. */ }
+
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (input.value === '0000') {
+        try { sessionStorage.setItem(storageKey, 'granted'); } catch { /* Allow this visit. */ }
+        showDecks();
+      } else {
+        error.hidden = false;
+        input.value = '';
+        input.focus();
+      }
+    });
+  </script>
 </body>
 </html>
