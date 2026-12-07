@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { Download, Globe, Mail, MapPin, QrCode } from "lucide-react";
+import { Contact, Download, Globe, Mail, MapPin, QrCode } from "lucide-react";
 import QRCode from "qrcode";
 import SEO from "@/components/SEO";
 
@@ -42,6 +42,7 @@ const JuniorCard = () => {
           <div className="mt-2.5 inline-flex items-center gap-1.5 text-xs font-medium text-neutral-400"><MapPin className="h-3.5 w-3.5" /><span>Paris · Seoul · Busan</span></div>
         </div>
         <div className="mt-7 grid grid-cols-2 gap-2.5 sm:gap-3">
+          <Tile href="/junior/business-card/" icon={<Contact className="h-5 w-5" />} title="Business Card" label="English · 한국어" />
           <Tile href={`mailto:${EMAIL}`} icon={<Mail className="h-5 w-5" />} title="Email" label={EMAIL} />
           <Tile href={`https://wa.me/${PHONE.replace(/\D/g, "")}`} icon={<span className="text-xl">◉</span>} title="WhatsApp" label="Chat directly" />
           <Tile href="https://insightmatches.com" icon={<Globe className="h-5 w-5" />} title="InsightMatches" label="EU Grant Platform" />
