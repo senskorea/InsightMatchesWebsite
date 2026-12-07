@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
-import { existsSync } from 'node:fs';
+import { existsSync, mkdirSync, copyFileSync } from 'node:fs';
+import path from 'node:path';
 import base from './vite.config';
 
 // A configured optional landing page may arrive before its source is committed.
@@ -19,5 +20,12 @@ export default defineConfig(async env => {
     console.warn(`Skipping unpublished optional entry: ${name} (${filename})`);
     return false;
   }));
-  return { ...config, build: { ...config.build, rollupOptions: { ...config.build?.rollupOptions, input: available } } };
+  return { ...config, plugins: [...(config.plugins || []), {
+    name: 'junior-static-entry',
+    closeBundle() {
+      const out = config.build?.outDir || 'dist';
+      mkdirSync(path.join(out, 'junior'), { recursive: true });
+      copyFileSync(path.join(out, 'index.html'), path.join(out, 'junior/index.html'));
+    },
+  }], build: { ...config.build, rollupOptions: { ...config.build?.rollupOptions, input: available } } };
 });

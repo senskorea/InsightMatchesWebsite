@@ -10,6 +10,7 @@ import DemoBanner from "./components/DemoBanner";
 
 import Platform from "./pages/Platform";
 import PaulCard from "./pages/PaulCard";
+import JuniorCard from "./pages/JuniorCard";
 import LifeSciences from "./pages/LifeSciences";
 import Referral from "./pages/Referral";
 import Dissemination from "./pages/Dissemination";
@@ -217,6 +218,7 @@ const AppContent = () => {
         <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/paul" element={<PaulCard />} />
+            <Route path="/junior" element={<JuniorCard />} />
             <Route path="/card" element={<PaulCard />} />
             <Route path="/lifesciences" element={<LifeSciences />} />
             <Route path="/referral" element={<Referral />} />
