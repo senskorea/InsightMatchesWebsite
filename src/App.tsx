@@ -9,6 +9,8 @@ import Index from "./pages/Index";
 import DemoBanner from "./components/DemoBanner";
 
 import Platform from "./pages/Platform";
+import SerenaCard from "./pages/SerenaCard";
+import MarkCard from "./pages/MarkCard";
 import PaulCard from "./pages/PaulCard";
 import JuniorCard from "./pages/JuniorCard";
 import LifeSciences from "./pages/LifeSciences";
@@ -217,6 +219,8 @@ const AppContent = () => {
       <div>
         <Routes>
             <Route path="/" element={<Index />} />
+            <Route path="/serena" element={<SerenaCard />} />
+            <Route path="/mark" element={<MarkCard />} />
             <Route path="/paul" element={<PaulCard />} />
             <Route path="/junior" element={<JuniorCard />} />
             <Route path="/card" element={<PaulCard />} />
