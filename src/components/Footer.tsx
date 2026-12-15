@@ -37,6 +37,9 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/pif" className="text-muted-foreground hover:text-primary transition-colors text-sm">Partner Information Form</Link>
+              </li>
+              <li>
                 <Link to="/eu-pic" className="text-muted-foreground hover:text-primary transition-colors text-sm">
                   {t('legalInformation')}
                 </Link>

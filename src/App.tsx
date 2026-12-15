@@ -25,6 +25,7 @@ import GenderEqualityPlan from "./pages/GenderEqualityPlan";
 import Education from "./pages/Education";
 import KBA from "./pages/KBA";
 import NotFound from "./pages/NotFound";
+import PIF from "./pages/PIF";
 import EUPIC from "./pages/EUPIC";
 import RnDDay from "./pages/RnDDay";
 import HorizonEurope from "./pages/HorizonEurope";
@@ -278,6 +279,7 @@ const AppContent = () => {
             <Route path="/about/gep" element={<GenderEqualityPlan />} />
             <Route path="/education" element={<Education />} />
             <Route path="/kba" element={<KBA />} />
+            <Route path="/pif" element={<PIF />} />
             <Route path="/eu-pic" element={<EUPIC />} />
             <Route path="/rndday" element={<RnDDay />} />
             <Route path="/request-demo" element={<RequestDemo />} />
