@@ -6,7 +6,7 @@ import { Copy, Share2, ChevronDown } from 'lucide-react';
 import { useState } from 'react';
 import { DropdownMenu, DropdownMenuTrigger, DropdownMenuContent, DropdownMenuItem } from '@/components/ui/dropdown-menu';
 
-const PAGE_URL = 'https://www.insightmatches.com/pif';
+const PAGE_URL = 'https://insightmatches.com/pif';
 
 async function copyText(text: string) {
   await navigator.clipboard.writeText(text);
@@ -32,6 +32,7 @@ const details = [
   ['Organisation type', 'Private company'],
   ['Headquarters', 'Busan, South Korea'],
   ['Incorporated', '2025'],
+  ['Legal representative', 'Paul Thomas CONVERSY'],
   ['Business registration number', '793-88-03747'],
   ['Corporate registration number', '180111-0160542'],
   ['Participant Identification Code (PIC)', '870627090'],
@@ -65,8 +66,8 @@ export default function PIF() {
               <DropdownMenuContent align="start" className="min-w-56 print:hidden">
                 <DropdownMenuItem onSelect={copyLink}>Copy page link</DropdownMenuItem>
                 <DropdownMenuItem asChild><a href={`mailto:?subject=${encodeURIComponent('InsightMatches partner profile')}&body=${encodeURIComponent(PAGE_URL)}`}>Share by email</a></DropdownMenuItem>
-                <DropdownMenuItem asChild><a href="/downloads/InsightMatches-PIF.pdf" download>Download PDF</a></DropdownMenuItem>
-                <DropdownMenuItem asChild><a href="/downloads/InsightMatches-PIF.docx" download>Download Word</a></DropdownMenuItem>
+                <DropdownMenuItem asChild><a href="/downloads/InsightMatches-PIF.pdf" download>Download Korean profile (PDF)</a></DropdownMenuItem>
+                <DropdownMenuItem asChild><a href="/downloads/InsightMatches-PIF.docx" download>Download Korean profile (Word)</a></DropdownMenuItem>
                 <DropdownMenuItem onSelect={() => window.setTimeout(() => window.print(), 0)}>Print / Save as PDF</DropdownMenuItem>
                 <DropdownMenuItem asChild><a href="mailto:info@insightmatches.com">Discuss a partnership</a></DropdownMenuItem>
               </DropdownMenuContent>
@@ -75,12 +76,27 @@ export default function PIF() {
           </div>
         </header>
         <section className="mb-10" aria-labelledby="organisation">
-          <h2 id="organisation" className="text-2xl font-semibold mb-4">Organisation details</h2>
+          <h2 id="organisation" className="text-2xl font-semibold mb-4">South Korea: organisation and registration</h2>
           <dl className="divide-y divide-border border border-border rounded-xl overflow-hidden">
             {details.map(([label, value]) => <div key={label} className="grid sm:grid-cols-2 gap-1 p-4"><dt className="text-muted-foreground">{label}</dt><dd className="font-medium break-words">{value}</dd></div>)}
           </dl>
           <p className="text-sm text-muted-foreground mt-3">This profile concerns the Korean company. Please contact us for the registered address and documentation required for your application.</p>
         <CopySection section="organisation" />
+        </section>
+        <section className="mb-10" aria-labelledby="registration">
+          <h2 id="registration" className="text-2xl font-semibold mb-4">Additional registration information</h2>
+          <div className="border border-border rounded-xl p-5 mb-4">
+            <h3 className="font-semibold mb-2">France registration</h3>
+            <dl><dt className="text-muted-foreground">France PIC</dt><dd className="font-medium">877195833</dd></dl>
+            <p className="mt-3 text-sm text-muted-foreground">This is a separate registration from the Korean company profiled above. Confirm the participating legal entity with us before using a PIC in a proposal.</p>
+          </div>
+          <div className="border border-border rounded-xl p-5">
+            <h3 className="font-semibold mb-2">Organisation Identifier (OID)</h3>
+            <p className="font-medium">E10374518</p>
+            <p className="mt-3 text-sm text-muted-foreground">Contact us to confirm the associated legal entity and the identifier required for your application.</p>
+          </div>
+          <p className="mt-4 text-muted-foreground">A Participant Identification Code (PIC) identifies an organisation in EU funding programmes. The Korean and French PICs are not interchangeable.</p>
+          <CopySection section="registration" />
         </section>
         <section className="mb-10" aria-labelledby="activities">
           <h2 id="activities" className="text-2xl font-semibold mb-4">Activities and expertise</h2>
@@ -104,8 +120,8 @@ export default function PIF() {
           <p className="font-semibold">Paul Thomas Conversy</p><p className="text-muted-foreground mb-3">Founder and CEO · Partnership enquiries</p>
           <a className="text-primary underline break-all" href="mailto:info@insightmatches.com">info@insightmatches.com</a>
           <p className="mt-2">www.insightmatches.com/pif</p>
-          <div className="flex gap-5 mt-5 print:hidden"><Link className="underline" to="/eu-pic">Registration information</Link><Link className="underline" to="/about/gep">Gender Equality Plan</Link></div>
-          <p className="text-sm text-muted-foreground mt-6">Updated 15 December 2026</p>
+          <div className="flex gap-5 mt-5 print:hidden"><a className="underline" href="#registration">Registration information</a><Link className="underline" to="/about/gep">Gender Equality Plan</Link></div>
+          <p className="text-sm text-muted-foreground mt-6">Updated 17 December 2026</p>
         <CopySection section="contact" />
         </section>
       </main>

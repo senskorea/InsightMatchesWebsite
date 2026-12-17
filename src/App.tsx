@@ -26,7 +26,6 @@ import Education from "./pages/Education";
 import KBA from "./pages/KBA";
 import NotFound from "./pages/NotFound";
 import PIF from "./pages/PIF";
-import EUPIC from "./pages/EUPIC";
 import RnDDay from "./pages/RnDDay";
 import HorizonEurope from "./pages/HorizonEurope";
 import GuideHorizonEuropeKorea from "./pages/GuideHorizonEuropeKorea";
@@ -280,7 +279,7 @@ const AppContent = () => {
             <Route path="/education" element={<Education />} />
             <Route path="/kba" element={<KBA />} />
             <Route path="/pif" element={<PIF />} />
-            <Route path="/eu-pic" element={<EUPIC />} />
+            <Route path="/eu-pic" element={<Navigate to="/pif" replace />} />
             <Route path="/rndday" element={<RnDDay />} />
             <Route path="/request-demo" element={<RequestDemo />} />
             <Route path="/nextrise" element={<RequestDemo />} />

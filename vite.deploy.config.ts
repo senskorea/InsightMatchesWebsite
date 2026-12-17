@@ -24,8 +24,10 @@ export default defineConfig(async env => {
     name: 'junior-static-entry',
     closeBundle() {
       const out = config.build?.outDir || 'dist';
-      mkdirSync(path.join(out, 'junior'), { recursive: true });
-      copyFileSync(path.join(out, 'index.html'), path.join(out, 'junior/index.html'));
+      for (const route of ['junior', 'pif', 'eu-pic']) {
+        mkdirSync(path.join(out, route), { recursive: true });
+        copyFileSync(path.join(out, 'index.html'), path.join(out, route, 'index.html'));
+      }
     },
   }], build: { ...config.build, rollupOptions: { ...config.build?.rollupOptions, input: available } } };
 });
