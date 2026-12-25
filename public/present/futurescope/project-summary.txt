@@ -1,38 +1,39 @@
-FUTURESCOPE Europe | Horizon Europe proposal | December 2026
+FUTURESCOPE Europe
 
-A proposed European forum turning foresight on emerging digital technologies into decisions, collaborations and practical regional roadmaps.
+Turn foresight on emerging digital technologies into decisions regions can act on.
 
-Researchers, companies, public authorities and civil society would compare emerging technologies, test scenarios and develop practical roadmaps through evidence review, expert rounds and workshops.
+Express interest by 8 January 2027: info@insightmatches.com
+Subject: FUTURESCOPE: expression of interest
 
-LIKELY PARTNERS AND PROPOSED CONTRIBUTIONS
-Zanasi Alessandro Srl: overall coordination, foresight, roadmaps and uptake.
-InsightMatches: capability mapping, stakeholder mobilisation and forums, with Asia Pacific scanning.
-PhiHub France: two Cotonou workshops and a Living Lab Report.
-ENoLL: Living Lab engagement, replication methods, peer learning and network uptake.
+A European forum where researchers, industry, regions and civil society turn emerging signals into decisions, collaborations and practical regional roadmaps. Participants would compare emerging technologies, test scenarios and develop roadmaps through evidence review, expert rounds and workshops.
 
-PARTNERS WE ARE LOOKING FOR
-Technology and impact assessment expertise: contribute to foresight and lead WP4. Indicative allocation: €330,000 across the relevant work packages.
-A Living Lab or regional innovation organisation: anchor a European regional case, engage local stakeholders and contribute to WP5 comparison and transferability. Open across Europe.
-Civil society expertise: resident perspectives, accessibility and societal impact in workshops and WP4.
+FUTURESCOPE aims to connect with analogous European Commission foresight activities, such as FOSI4EIC, which involves EISMEA and the Joint Research Centre, so that the forum complements that work.
 
-For the Living Lab opportunity, send a short profile, relevant experience, regional connections, potential contribution and contact person to info@insightmatches.com by 8 January 2027. No detailed proposal or budget is needed at this stage.
+WHAT REGIONS GAIN
+Earlier sight of change, linked to decisions your region faces.
+Scenarios and roadmaps tested with researchers, industry and residents, with clear next actions and owners.
+Connections across disciplines, organisations and regions, including SMEs and civil society.
+A practical guide for adapting what works elsewhere to local conditions.
 
-WORK PACKAGES — PROPOSED LEADS
-WP1 Governance — Zanasi.
-WP2 Foresight — Zanasi.
-WP3 Community mobilisation — InsightMatches, with PhiHub France and ENoLL contributions.
-WP4 Impact assessment — open role.
-WP5 Regional validation — City of Espoo, proposed; ENoLL and a Living Lab or regional partner contribute.
-WP6 Roadmaps and uptake — Zanasi.
+JOIN THE FORUM
+Research and foresight organisations: methods, evidence and expertise on emerging technologies and their implications.
+Regions and cities: a practical decision to explore, local stakeholders and a setting to test roadmaps.
+Industry and civil society: market and technical insight, resident perspectives, accessibility and societal impact.
 
-Indicative project budget: €3.51 million over 36 months. Partner roles and allocations are developed around each organisation’s contribution. The Living Lab delivery role is distinct from ENoLL’s network contribution. Its scope and allocation, and those of a civil society partner, would be shaped with suitable candidates.
+Send a short profile, relevant experience, regional connections, potential contribution and contact person. A short note is enough at this stage.
 
-Proposed duration: 36 months, with four overlapping foresight cycles.
+WORK PACKAGES
+WP1 Governance: coordination, quality and data plans, and European liaison.
+WP2 Foresight: signals radar, expert rounds, scenarios and methodology review.
+WP3 Community mobilisation: stakeholder mapping, forums, workshops and Living Lab engagement.
+WP4 Impact assessment: industrial, societal, environmental and ethical assessment.
+WP5 Regional validation: regional cases, comparison and a replication guide.
+WP6 Roadmaps and uptake: roadmaps, institutional ownership, follow up and continuity.
 
-Proposed regional settings include Espoo, Tallinn and Cotonou.
+ABOUT INSIGHTMATCHES
+InsightMatches is an AI powered platform supporting international research and innovation funding, connecting capability profiling, funding discovery, consortium building and proposal development. In FUTURESCOPE, it would focus on capability mapping, stakeholder mobilisation and forums, with Asia Pacific scanning.
 
-Target: HORIZON-CL4-2027-04-DIGITAL-EMERGING-10, Horizon scanning and foresight in future enabling digital technologies (CSA).
-The focus is foresight and coordination, producing evidence briefs, scenarios and roadmaps to inform future research and investment decisions.
+ABOUT THE CALL
+Horizon Europe topic HORIZON-CL4-2027-04-DIGITAL-EMERGING-10: Horizon scanning and foresight in future enabling digital technologies (CSA). Call window: 17 November 2026 to 18 March 2027. Lump sum Coordination and Support Action. Planned duration: 36 months, with four overlapping foresight cycles.
 
-Contact: Paul Conversy, InsightMatches
-info@insightmatches.com
+https://insightmatches.com/present/futurescope/
