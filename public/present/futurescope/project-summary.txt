@@ -34,12 +34,12 @@ REGIONAL COMPARISON
 European cases and a proposed international comparison in Cotonou, Benin, would examine how findings transfer across settings. Case hosts and local delivery arrangements remain to be confirmed.
 
 WORK PACKAGES
-WP1 Governance: coordination, quality and data plans, and European liaison.
-WP2 Foresight: signals radar, expert rounds, scenarios and methodology review.
-WP3 Community mobilisation: stakeholder mapping, forums, workshops and Living Lab engagement.
-WP4 Impact assessment: industrial, economic, societal and environmental assessment, including accessibility and distribution of benefits and risks.
-WP5 Regional validation: regional cases, comparison and a replication guide.
-WP6 Roadmaps and uptake: roadmaps, institutional ownership, follow up and continuity.
+WP1 Governance: Coordinate partners, monitor progress and quality, manage data and ethics, and maintain liaison with relevant European initiatives.
+WP2 Foresight: Identify emerging technology signals, test assumptions through expert rounds, and develop scenarios that help partners explore future opportunities and uncertainties.
+WP3 Community mobilisation: Map relevant researchers, companies, public authorities and communities, then bring them together through accessible forums, workshops and Living Lab activities.
+WP4 Impact assessment: Assess industrial, economic, societal and environmental implications, comparing potential benefits, risks and adoption barriers, including accessibility and who gains or loses.
+WP5 Regional validation: Test how foresight findings inform decisions in participating regions, compare experiences across cases, and produce practical guidance for applying the approach elsewhere.
+WP6 Roadmaps and uptake: Turn findings into practical roadmaps with clear priorities, responsible organisations and next steps, supporting continued collaboration and use beyond the project.
 
 ABOUT INSIGHTMATCHES
 InsightMatches is an AI powered platform supporting international research and innovation funding, connecting capability profiling, funding discovery, consortium building and proposal development. In FUTURESCOPE, it would focus on capability mapping, stakeholder mobilisation and forums, with Asia Pacific scanning.
