@@ -2,12 +2,15 @@ FUTURESCOPE Europe
 
 Turn foresight on emerging digital technologies into decisions regions can act on.
 
-Express interest by 8 January 2027: info@insightmatches.com
+Discuss a contribution: info@insightmatches.com
 Subject: FUTURESCOPE: expression of interest
 
-A European forum where researchers, industry, regions and civil society turn emerging signals into decisions, collaborations and practical regional roadmaps. Participants would compare emerging technologies, test scenarios and develop roadmaps through evidence review, expert rounds and workshops.
+A proposed European forum where researchers, industry, regions and civil society turn emerging signals into decisions, collaborations and practical regional roadmaps. Participants would compare emerging technologies, test scenarios and develop roadmaps through evidence review, expert rounds and workshops.
 
 FUTURESCOPE aims to connect with analogous European Commission foresight activities, such as FOSI4EIC, which involves EISMEA and the Joint Research Centre, so that the forum complements that work.
+
+STATUS AND SCOPE
+The proposal is under development and subject to funding. Partner responsibilities, resources and delivery arrangements remain to be agreed. The action focuses on foresight and coordination; research execution, prototypes and deployment require separate funding.
 
 WHAT REGIONS GAIN
 Earlier sight of change, linked to decisions your region faces.
@@ -22,11 +25,19 @@ Industry and civil society: market and technical insight, resident perspectives,
 
 Send a short profile, relevant experience, regional connections, potential contribution and contact person. A short note is enough at this stage.
 
+REGIONAL AND LIVING LAB INVITATION
+Initial expressions of interest by 8 January 2027. We seek a Living Lab or regional innovation organisation to anchor a regional case, open across Europe with no preferred country. Include regional connections and experience facilitating participatory discussions about emerging technologies. No detailed proposal or budget is required at this stage. The role complements ENoLL’s proposed network contribution; ENoLL has confirmed interest, with formal participation and responsibilities still to be agreed. Responsibilities, budget and funding eligibility will be reviewed with suitable candidates. An expression of interest does not imply a funded place or an additional project site. This deadline applies to the regional invitation, not all partner discussions.
+
+We also welcome technology assessment and impact evaluation expertise as a separate contribution.
+
+REGIONAL COMPARISON
+European cases and a proposed international comparison in Cotonou, Benin, would examine how findings transfer across settings. Case hosts and local delivery arrangements remain to be confirmed.
+
 WORK PACKAGES
 WP1 Governance: coordination, quality and data plans, and European liaison.
 WP2 Foresight: signals radar, expert rounds, scenarios and methodology review.
 WP3 Community mobilisation: stakeholder mapping, forums, workshops and Living Lab engagement.
-WP4 Impact assessment: industrial, societal, environmental and ethical assessment.
+WP4 Impact assessment: industrial, economic, societal and environmental assessment, including accessibility and distribution of benefits and risks.
 WP5 Regional validation: regional cases, comparison and a replication guide.
 WP6 Roadmaps and uptake: roadmaps, institutional ownership, follow up and continuity.
 
@@ -37,3 +48,6 @@ ABOUT THE CALL
 Horizon Europe topic HORIZON-CL4-2027-04-DIGITAL-EMERGING-10: Horizon scanning and foresight in future enabling digital technologies (CSA). Call window: 17 November 2026 to 18 March 2027. Lump sum Coordination and Support Action. Planned duration: 36 months, with four overlapping foresight cycles.
 
 https://insightmatches.com/present/futurescope/
+
+Full concept note:
+https://docs.google.com/document/d/1tafQ86gQWfEnsEY-SKYQMaE9LNHiksz9kR6mworPDbY/edit
